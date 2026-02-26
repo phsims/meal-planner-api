@@ -1,0 +1,28 @@
+# Django Core
+Django==4.2.11
+djangorestframework==3.14.0
+
+# Database
+psycopg[binary]==3.1.18
+
+# CORS Support
+django-cors-headers==4.3.1
+
+# Filtering
+django-filter==23.5
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# API Documentation
+drf-spectacular==0.27.1
+
+# Image Processing (for recipe images)
+Pillow==10.2.0
+
+# Background Tasks (for future use)
+celery==5.3.6
+redis==5.0.1
+
+# Production Server
+gunicorn==21.2.0
